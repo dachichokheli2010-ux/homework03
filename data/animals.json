@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Rex", "species": "dog", "color": "brown", "age": 4 },
+  { "id": 2, "name": "Luna", "species": "cat", "color": "black", "age": 2 },
+  { "id": 3, "name": "Nemo", "species": "fish", "color": "orange", "age": 1 },
+  { "id": 4, "name": "Rio", "species": "parrot", "color": "red", "age": 6 },
+  { "id": 5, "name": "Ruby", "species": "cardinal", "color": "red", "age": 3 },
+  { "id": 6, "name": "Snow", "species": "rabbit", "color": "white", "age": 2 },
+  { "id": 7, "name": "Max", "species": "dog", "color": "black", "age": 7 },
+  { "id": 8, "name": "Foxy", "species": "fox", "color": "red", "age": 5 }
+]

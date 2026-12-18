@@ -1,0 +1,7 @@
+[
+  { "id": 1, "title": "Getting started with Express", "content": "Express is a minimal Node.js framework.", "author": "Dachi" },
+  { "id": 2, "title": "What is CRUD", "content": "Create, Read, Update, Delete.", "author": "Dachi" },
+  { "id": 3, "title": "Pagination explained", "content": "Use page and take query params.", "author": "Nika" },
+  { "id": 4, "title": "Headers in HTTP", "content": "Headers carry extra info with a request.", "author": "Nika" },
+  { "id": 5, "title": "Nodemon tips", "content": "Nodemon restarts the server on file changes.", "author": "Dachi" }
+]
